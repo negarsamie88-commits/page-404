@@ -1,0 +1,107 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+img{
+    width: 100%;
+}
+.container{
+    background-image: url(./img/404_2.jpg);
+    height: 100vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+    overflow: hidden;
+}
+.container::before{
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(130, 127, 127, 0.2);
+    backdrop-filter: blur(50px);
+}
+.row{
+    position: relative;
+    z-index: 100;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+.img_404{
+    background-color: rgba(130, 127, 127, 0.2);
+    backdrop-filter: blur(50px);
+    border-radius: 100%;
+    -webkit-border-radius: 100%;
+    -moz-border-radius: 100%;
+    -ms-border-radius: 100%;
+    -o-border-radius: 100%;
+}
+.text_404{
+    background-color: #fff;
+    margin-top: 3.5rem;
+    padding: 17px;
+    border-radius: 28px;
+    color: #7c69c6;
+    text-align: center;
+    cursor: pointer;
+    -webkit-border-radius: 28px;
+    -moz-border-radius: 28px;
+    -ms-border-radius: 28px;
+    -o-border-radius: 28px;
+    width: 23%;
+}
+.img_animation{
+    position: absolute;
+    top: 0;
+    max-width: 170px;
+    animation: animation 2s infinite alternate;
+    -webkit-animation: animation 2s infinite alternate;
+}
+.position1{
+    top: 20px;
+    right: 10px;
+}
+.position2{
+    right: 10px;
+    top: 80%;
+}
+.position3{
+    left: 5%;
+    top: 80%;
+}
+.position4{
+    top: 21px;
+
+}
+@keyframes animation{
+    0%{
+        transform: translateY(0);
+        -webkit-transform: translateY(0);
+        -moz-transform: translateY(0);
+        -ms-transform: translateY(0);
+        -o-transform: translateY(0);
+}
+100%{
+    transform: translateY(-10px);
+    -webkit-transform: translateY(-10px);
+    -moz-transform: translateY(-10px);
+    -ms-transform: translateY(-10px);
+    -o-transform: translateY(-10px);
+}
+}
+@media screen and (max-width:768px){
+    .img_animation{
+        max-width: 100px;
+    }
+    .text_404{
+        width: 60%;
+    }
+    
+}
